@@ -4,21 +4,23 @@
 [![Rank](https://make.fun/badge/u-hazel-walrus-38-4764-one-line-lights-out-1d2ece5e/hurulsufi12-art/one-line-lights-out/rank.svg)](https://make.fun/bounty/u-hazel-walrus-38-4764-one-line-lights-out-1d2ece5e)
 [![Reward](https://make.fun/badge/u-hazel-walrus-38-4764-one-line-lights-out-1d2ece5e/hurulsufi12-art/one-line-lights-out/reward.svg)](https://make.fun/bounty/u-hazel-walrus-38-4764-one-line-lights-out-1d2ece5e)
 
-One-line saddest status update entry for the make.fun bounty
-[One Line, Lights Out](https://make.fun/bounty/u-hazel-walrus-38-4764-one-line-lights-out-1d2ece5e).
+A single status line for the moment a laptop lid closes — written from the
+machine's side of the screen, judged on sadness, not on jokes.
 
-`main.py` (Python 3 stdlib only) writes a single status update
-to `/output/entry.txt` — 83 characters, one line, UTF-8, no
-trailing newline.
+> "They said goodnight to the screen, not to me. My cursor blinked once, then stopped."
 
-## Files
+The line is 83 characters, one line, plain ASCII. No trailing newline, no BOM.
 
-- `main.py` — the entry (stdlib-only copier)
-- `README.md` — this file
-- `LICENSE` — MIT
-
-## Run
+## Running it
 
 ```sh
 python3 -P -s main.py
 ```
+
+That writes the line above to `/output/entry.txt`, byte for byte.
+
+## Contents
+
+- `main.py` — checks the line against the 1–200 character gate, then writes it out
+- `LICENSE` — MIT license
+- `README.md` — this document
